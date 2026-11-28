@@ -13,6 +13,7 @@ Monorepo del lanzamiento de INIMEG ANALYTICS: identidad visual, web oficial y pr
 | `portfolio/erp-demo/` | Demo 5: gestión comercial de "Norte Insumos" (stock, ventas, facturación, cuentas corrientes) | 3005 |
 | `portfolio/realestate-demo/` | Demo 6: portal + CRM inmobiliario de "Lumen Propiedades" (buscador, mapa, embudo de leads, métricas) | 3006 |
 | `portfolio/automation-demo/` | Demo 7: automatizaciones del estudio contable "Ríos & Asoc." (flujos visuales, registro, conciliación real, webhook) | 3007 |
+| `portfolio/saas-demo/` | Demo 8: "Pulso", SaaS multi-gimnasio (socios, cuotas, recepción, clases, app del socio, consola) | 3008 |
 | `documentation/` | Arquitectura, despliegue, guía de contenidos, capturas | — |
 
 ## Arranque rápido

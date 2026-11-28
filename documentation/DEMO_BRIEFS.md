@@ -81,6 +81,6 @@ build + lint sin errores, README, `portfolio-card.json` y capturas.
 | 3005 | `portfolio/erp-demo` | Norte Insumos — stock y facturación | Gestión / inventario |
 | 3006 | `portfolio/realestate-demo` | Lumen Propiedades — portal + CRM | Web + CRM / inmobiliarias |
 | 3007 | `portfolio/automation-demo` | Ríos & Asoc. — automatización contable | Automatización de procesos |
-| 3008 | (pendiente) | Pulso — SaaS para gimnasios | SaaS |
+| 3008 | `portfolio/saas-demo` | Pulso — SaaS para gimnasios | Productos SaaS |
 | 3009 | (pendiente) | Frío Sur — servicio técnico (PWA) | Software a medida |
 | 3010 | (pendiente) | Metalúrgica Ferro — del Excel al sistema | Modernización |
