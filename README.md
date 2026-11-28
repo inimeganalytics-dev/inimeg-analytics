@@ -15,6 +15,7 @@ Monorepo del lanzamiento de INIMEG ANALYTICS: identidad visual, web oficial y pr
 | `portfolio/automation-demo/` | Demo 7: automatizaciones del estudio contable "Ríos & Asoc." (flujos visuales, registro, conciliación real, webhook) | 3007 |
 | `portfolio/saas-demo/` | Demo 8: "Pulso", SaaS multi-gimnasio (socios, cuotas, recepción, clases, app del socio, consola) | 3008 |
 | `portfolio/field-demo/` | Demo 9: "Frío Sur", servicio técnico con despacho y app offline (PWA, firma, informe PDF) | 3009 |
+| `portfolio/modernization-demo/` | Demo 10: "Metalúrgica Ferro", del Excel al sistema (importación de planilla real, planificación por máquina, tablero de planta) | 3010 |
 | `documentation/` | Arquitectura, despliegue, guía de contenidos, capturas | — |
 
 ## Arranque rápido
