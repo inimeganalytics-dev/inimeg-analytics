@@ -65,3 +65,22 @@ bajo, gráfico de ventas por día) · CRUD de productos (con variantes y stock) 
 categorías · pedidos (ver detalle, cambiar estado: pendiente, pagado, preparando,
 enviado, entregado, cancelado) · clientes (listado y detalle con sus pedidos).
 Credenciales de demo documentadas en el README (generadas por el seed, no reales).
+
+## Ampliación a 10 proyectos (28/11/2026)
+
+Plan: https://claude.ai/artifact/TMyHFJa4kGXVZchBfg55i7. Los demos 3 a 10 son **SPAs estáticas**
+(Vite + React 19 + TypeScript + Tailwind CSS 4) con datos ficticios generados o guardados en el navegador,
+publicadas como *static assets* de Cloudflare Workers (sin consumo de CPU, a diferencia de Plano).
+Mismas reglas comunes: franja de demo, pie "Diseño y desarrollo", accesibilidad AA, mobile first,
+build + lint sin errores, README, `portfolio-card.json` y capturas.
+
+| Puerto | Carpeta | Demo | Servicio |
+|---|---|---|---|
+| 3003 | `portfolio/dashboard-demo` | Mesa — tablero de ventas gastronómico | Dashboards y analítica |
+| 3004 | `portfolio/booking-demo` | Alba — turnos de clínica odontológica | Turnos y reservas |
+| 3005 | `portfolio/erp-demo` | Norte Insumos — stock y facturación | Gestión / inventario |
+| 3006 | `portfolio/realestate-demo` | Lumen Propiedades — portal + CRM | Web + CRM / inmobiliarias |
+| 3007 | `portfolio/automation-demo` | Ríos & Asoc. — automatización contable | Automatización de procesos |
+| 3008 | `portfolio/saas-demo` | Pulso — SaaS para gimnasios | Productos SaaS |
+| 3009 | `portfolio/field-demo` | Frío Sur — servicio técnico (PWA) | Software a medida |
+| 3010 | `portfolio/modernization-demo` | Metalúrgica Ferro — del Excel al sistema | Modernización |

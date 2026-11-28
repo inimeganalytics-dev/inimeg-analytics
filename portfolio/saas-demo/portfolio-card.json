@@ -1,0 +1,36 @@
+{
+  "name": "Pulso — SaaS para gimnasios",
+  "slug": "pulso-gym-saas",
+  "demo": true,
+  "category_es": "SaaS multi-cliente · Gimnasios y estudios",
+  "category_en": "Multi-tenant SaaS · Gyms and studios",
+  "description_es": "Plataforma SaaS ficticia que atiende a varios gimnasios desde un mismo sistema, cada uno con su marca, planes y datos aislados: socios y cuotas, recepción con control de acceso, clases con cupo y asistencia, pagos, app del socio para reservar y consola del proveedor con MRR y altas de gimnasios. Proyecto demostrativo: empresas, personas y precios ficticios.",
+  "description_en": "Fictional SaaS platform serving several gyms from one system, each with its own brand, plans and isolated data: members and fees, front-desk access control, classes with capacity and attendance, payments, a member app for bookings, and a provider console with MRR and gym onboarding. Demo project: fictional companies, people and prices.",
+  "tech": ["React 19", "TypeScript", "Vite", "Tailwind CSS 4", "Multi-tenant", "Cloudflare Workers (static assets)"],
+  "features_es": [
+    "Varios gimnasios en una plataforma, con selector y datos aislados",
+    "Marca por gimnasio: el color se aplica en vivo a panel y app",
+    "Socios con planes, cuotas, vencimientos y alta con primer cobro",
+    "Recepción: control de acceso por cuota y por visitas semanales del plan",
+    "Grilla de clases con cupo, reservas y toma de asistencia",
+    "Pagos por mes y medio de pago, exportables a CSV",
+    "App del socio: estado de cuota, reservas y carnet",
+    "Panel del gimnasio: altas y bajas, ocupación por franja y vencimientos próximos",
+    "Consola del SaaS: MRR de 12 meses, planes y alta de gimnasios nuevos"
+  ],
+  "features_en": [
+    "Several gyms on one platform, with tenant switcher and isolated data",
+    "Per-gym branding: color applied live to dashboard and app",
+    "Members with plans, fees, due dates and sign-up with first payment",
+    "Front desk: access control by payment status and weekly visit limits",
+    "Class schedule with capacity, bookings and attendance",
+    "Monthly payments by method, exportable to CSV",
+    "Member app: fee status, bookings and access pass",
+    "Gym dashboard: sign-ups and churn, occupancy by time slot, upcoming renewals",
+    "SaaS console: 12-month MRR, plans and onboarding of new gyms"
+  ],
+  "cover": "documentation/screenshots/saas-demo/cover-1600x1000.png",
+  "screenshots_dir": "documentation/screenshots/saas-demo/",
+  "demo_url_local": "http://localhost:3008",
+  "repo_path": "portfolio/saas-demo"
+}

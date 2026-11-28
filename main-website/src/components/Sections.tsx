@@ -136,10 +136,12 @@ export function WorkSection({ lang, t }: { lang: Locale; t: Dictionary }) {
                       {t.work.viewCase}
                       <ArrowRight size={16} className="arrow" />
                     </Link>
-                    <a href={site.demos[p.demo]} target="_blank" rel="noopener noreferrer" className="btn btn-ghost !min-h-11 !text-sm">
-                      {t.work.viewDemo}
-                      <ArrowUpRight size={16} />
-                    </a>
+                    {site.demos[p.demo] && (
+                      <a href={site.demos[p.demo]} target="_blank" rel="noopener noreferrer" className="btn btn-ghost !min-h-11 !text-sm">
+                        {t.work.viewDemo}
+                        <ArrowUpRight size={16} />
+                      </a>
+                    )}
                   </div>
                 </div>
               </article>

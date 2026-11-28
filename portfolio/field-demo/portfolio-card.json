@@ -1,0 +1,34 @@
+{
+  "name": "Frío Sur — Servicio técnico con app offline",
+  "slug": "friosur-field-service-pwa",
+  "demo": true,
+  "category_es": "Software a medida · Servicio técnico en campo",
+  "category_en": "Custom software · Field service",
+  "description_es": "Sistema para una empresa ficticia de climatización: tablero de despacho con la agenda de cada técnico y órdenes por asignar, y una app instalable (PWA) para los técnicos que funciona sin señal, con checklist por tipo de trabajo, materiales, fotos, firma del cliente e informe listo para guardar en PDF. Proyecto demostrativo: empresa, clientes y precios ficticios.",
+  "description_en": "System for a fictional HVAC company: dispatch board with each technician's schedule and unassigned orders, plus an installable app (PWA) for technicians that works without signal, with per-job checklists, parts, photos, customer signature and a report ready to save as PDF. Demo project: fictional company, customers and prices.",
+  "tech": ["React 19", "TypeScript", "Vite", "Tailwind CSS 4", "PWA / Service Worker", "Canvas (firma)", "Cloudflare Workers (static assets)"],
+  "features_es": [
+    "Tablero de despacho: agenda por técnico, hora actual y órdenes por asignar con sugerencia por zona",
+    "Alta de órdenes por cliente y equipo, con historial de servicios del equipo",
+    "App del técnico instalable que abre y funciona sin conexión",
+    "Cambios guardados en el teléfono y sincronización automática al volver la señal",
+    "Checklist según el tipo de trabajo, diagnóstico y materiales usados",
+    "Fotos desde la cámara, comprimidas en el dispositivo",
+    "Firma del cliente en pantalla",
+    "Informe de servicio con totales, listo para guardar como PDF"
+  ],
+  "features_en": [
+    "Dispatch board: per-technician schedule, current time and unassigned orders with zone suggestion",
+    "Order creation by customer and equipment, with equipment service history",
+    "Installable technician app that opens and works offline",
+    "Changes stored on the phone and synced automatically when back online",
+    "Checklist per job type, diagnosis and parts used",
+    "Camera photos, compressed on the device",
+    "On-screen customer signature",
+    "Service report with totals, ready to save as PDF"
+  ],
+  "cover": "documentation/screenshots/field-demo/cover-1600x1000.png",
+  "screenshots_dir": "documentation/screenshots/field-demo/",
+  "demo_url_local": "http://localhost:3009",
+  "repo_path": "portfolio/field-demo"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Alba — Turnos online",
+  "slug": "alba-booking-system",
+  "demo": true,
+  "category_es": "Sistema de turnos · Salud y profesionales",
+  "category_en": "Booking system · Healthcare & professionals",
+  "description_es": "Sistema de turnos para una clínica odontológica ficticia con 4 profesionales: reserva online en 4 pasos, agenda diaria y semanal con arrastrar y soltar, fichas de pacientes, recordatorios por WhatsApp con confirmación y lista de espera que se ofrece cuando se libera un horario. Proyecto demostrativo: clínica y datos ficticios.",
+  "description_en": "Booking system for a fictional dental clinic with 4 practitioners: 4-step online booking, daily and weekly drag-and-drop calendar, patient records, WhatsApp reminders with confirmation and a waitlist offered whenever a slot opens up. Demo project: fictional clinic and data.",
+  "tech": ["React 19", "TypeScript", "Vite", "Tailwind CSS 4", "Zod", "Cloudflare Workers (static assets)"],
+  "features_es": [
+    "Reserva online 24 h: tratamiento, profesional o primer turno disponible, día y horario",
+    "Disponibilidad real según horarios, duración del tratamiento, bloqueos y turnos tomados",
+    "Agenda por día (todos los profesionales) y por semana (un profesional)",
+    "Mover turnos arrastrando, con validación de superposición y especialidad",
+    "Carga rápida desde recepción y bloqueo de horarios",
+    "Ficha del paciente con historial, ausencias y notas",
+    "Recordatorios por WhatsApp con vista previa y confirmación",
+    "Lista de espera con horarios sugeridos y asignación en un clic",
+    "Panel con ocupación, ausentismo y reservas online"
+  ],
+  "features_en": [
+    "24/7 online booking: treatment, practitioner or first available, day and time",
+    "Real availability based on schedules, treatment length, blocks and booked slots",
+    "Daily view (all practitioners) and weekly view (one practitioner)",
+    "Drag-and-drop rescheduling with overlap and specialty validation",
+    "Quick front-desk booking and time blocking",
+    "Patient records with history, no-shows and notes",
+    "WhatsApp reminders with preview and confirmation",
+    "Waitlist with suggested slots and one-click assignment",
+    "Dashboard with occupancy, no-show rate and online bookings"
+  ],
+  "cover": "documentation/screenshots/booking-demo/cover-1600x1000.png",
+  "screenshots_dir": "documentation/screenshots/booking-demo/",
+  "demo_url_local": "http://localhost:3004",
+  "repo_path": "portfolio/booking-demo"
+}

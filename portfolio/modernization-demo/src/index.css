@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@theme {
+  --color-ink: #1C1917;
+  --color-ember: #EA580C;
+  --color-steel: #57534E;
+  --color-bg: #F5F5F4;
+  --color-line: #E7E5E4;
+  --color-muted: #78716C;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+html { background: var(--color-bg); color: var(--color-ink); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid var(--color-ember); outline-offset: 2px; border-radius: 3px; }
+.tabular { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+@keyframes slide-in { from { transform: translateX(16px); opacity: 0 } to { transform: none; opacity: 1 } }
+.anim-in { animation: slide-in .2s ease-out; }

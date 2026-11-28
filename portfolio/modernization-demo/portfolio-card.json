@@ -1,0 +1,34 @@
+{
+  "name": "Metalúrgica Ferro — Del Excel al sistema",
+  "slug": "ferro-excel-to-production",
+  "demo": true,
+  "category_es": "Modernización de procesos · Industria",
+  "category_en": "Process modernization · Manufacturing",
+  "description_es": "Modernización para un taller metalúrgico ficticio que llevaba los pedidos en Excel: se importa la planilla real con sus errores (clientes escritos de mil formas, fechas mezcladas, duplicados), se corrige en pantalla y se convierte en órdenes de producción con planificación por máquina y tablero de planta. Proyecto demostrativo: empresa, clientes y pedidos ficticios.",
+  "description_en": "Modernization for a fictional metalworking shop that tracked orders in Excel: the real spreadsheet is imported with its errors (customer names spelled many ways, mixed dates, duplicates), fixed on screen and turned into production orders with per-machine scheduling and a shop-floor board. Demo project: fictional company, customers and orders.",
+  "tech": ["React 19", "TypeScript", "Vite", "Tailwind CSS 4", "Lectura/escritura .xlsx sin librerías", "Planificación por capacidad", "Cloudflare Workers (static assets)"],
+  "features_es": [
+    "Importación de .xlsx y .csv en el navegador, sin subir el archivo",
+    "Detección de títulos y columnas aunque la planilla tenga filas extra",
+    "Unificación de clientes y productos escritos de distintas formas",
+    "Fechas en texto, año de 2 dígitos o formato de Excel convertidas",
+    "Duplicados y datos faltantes marcados y corregibles en la tabla",
+    "Planificación por máquina (Gantt) con entregas y órdenes atrasadas",
+    "Secuencia por fecha de entrega o prioridad manual, recalculada al instante",
+    "Tablero de planta con la cola de cada puesto"
+  ],
+  "features_en": [
+    "In-browser .xlsx and .csv import, the file is never uploaded",
+    "Header and column detection even with extra rows in the sheet",
+    "Customer and product names unified across spellings",
+    "Text dates, 2-digit years and Excel serial dates converted",
+    "Duplicates and missing data flagged and fixable in the table",
+    "Per-machine scheduling (Gantt) with due dates and late orders",
+    "Sequencing by due date or manual priority, recalculated instantly",
+    "Shop-floor board with each workstation's queue"
+  ],
+  "cover": "documentation/screenshots/modernization-demo/cover-1600x1000.png",
+  "screenshots_dir": "documentation/screenshots/modernization-demo/",
+  "demo_url_local": "http://localhost:3010",
+  "repo_path": "portfolio/modernization-demo"
+}

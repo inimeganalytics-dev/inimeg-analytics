@@ -1,0 +1,36 @@
+{
+  "name": "Norte Insumos — Gestión comercial",
+  "slug": "norte-erp-inventory-billing",
+  "demo": true,
+  "category_es": "Sistema de gestión · Stock, ventas y facturación",
+  "category_en": "Management system · Inventory, sales & invoicing",
+  "description_es": "Sistema de gestión para una distribuidora ficticia de insumos: stock en dos depósitos con movimientos y transferencias, circuito presupuesto → pedido → remito → factura con trazabilidad, factura A/B con CAE simulado, cuentas corrientes con vencimientos y cobros, y compras sugeridas según stock mínimo. Proyecto demostrativo: empresa y datos ficticios, sin validez fiscal.",
+  "description_en": "Management system for a fictional supplies distributor: two-warehouse inventory with movements and transfers, quote → order → delivery note → invoice flow with full traceability, A/B invoices with simulated tax authorization code, customer accounts with due dates and payments, and purchase suggestions from minimum stock. Demo project: fictional company and data, no tax validity.",
+  "tech": ["React 19", "TypeScript", "Vite", "Tailwind CSS 4", "BarcodeDetector API", "Cloudflare Workers (static assets)"],
+  "features_es": [
+    "Stock por depósito con mínimo, alertas, ajustes y transferencias",
+    "Historial de movimientos por producto",
+    "Presupuesto → pedido → remito → factura, con trazabilidad entre comprobantes",
+    "Control de stock al despachar y descuento automático en el remito",
+    "Factura A o B según condición de IVA, con CAE simulado e impresión a PDF",
+    "Cuentas corrientes: saldo, vencidos, límite de crédito y registro de cobros",
+    "Sugerencia de compra por proveedor y recepción de mercadería",
+    "Lectura de código de barras con la cámara (navegadores compatibles)",
+    "Panel con ventas, margen, cuentas a cobrar y stock valorizado"
+  ],
+  "features_en": [
+    "Per-warehouse stock with minimums, alerts, adjustments and transfers",
+    "Movement history per product",
+    "Quote → order → delivery note → invoice with document traceability",
+    "Stock check on dispatch and automatic deduction on the delivery note",
+    "A or B invoice by tax status, simulated authorization code, print to PDF",
+    "Customer accounts: balance, overdue, credit limit and payments",
+    "Purchase suggestions per supplier and goods receipt",
+    "Camera barcode scanning (supported browsers)",
+    "Dashboard with sales, margin, receivables and inventory value"
+  ],
+  "cover": "documentation/screenshots/erp-demo/cover-1600x1000.png",
+  "screenshots_dir": "documentation/screenshots/erp-demo/",
+  "demo_url_local": "http://localhost:3005",
+  "repo_path": "portfolio/erp-demo"
+}
