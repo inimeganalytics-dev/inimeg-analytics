@@ -1,0 +1,42 @@
+{
+  "name": "Lumen Propiedades — Portal + CRM inmobiliario",
+  "slug": "lumen-realestate-portal-crm",
+  "demo": true,
+  "category_es": "Portal web + CRM · Inmobiliarias",
+  "category_en": "Web portal + CRM · Real estate",
+  "description_es": "Portal de propiedades para una inmobiliaria ficticia con buscador, filtros, mapa y fichas con consulta, conectado a un CRM interno: cada consulta entra como lead al embudo, se asigna a un agente, se agenda la visita y se mide la conversión. Proyecto demostrativo: empresa, propiedades y personas ficticias.",
+  "description_en": "Property portal for a fictional real-estate agency with search, filters, map and listing pages with contact form, connected to an internal CRM: every inquiry becomes a lead in the pipeline, gets assigned to an agent, visits are scheduled and conversion is measured. Demo project: fictional company, listings and people.",
+  "tech": [
+    "React 19",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS 4",
+    "Zod",
+    "SVG",
+    "Cloudflare Workers (static assets)"
+  ],
+  "features_es": [
+    "Buscador con filtros por operación, tipo, barrio, precio y ambientes, compartibles por URL",
+    "Vista de mapa con marcadores de precio",
+    "Ficha con galería, plano, características y formulario de consulta validado",
+    "Favoritos del visitante",
+    "Embudo de leads con arrastrar y soltar entre etapas",
+    "Ficha del lead: asignación de agente, actividad, visitas agendadas",
+    "Gestión de propiedades: precio, estado, destacadas y conversión de visitas a consultas",
+    "Métricas: embudo por etapa, consultas por origen, tiempo de respuesta y desempeño por asesor"
+  ],
+  "features_en": [
+    "Search with filters by operation, type, neighborhood, price and rooms, shareable via URL",
+    "Map view with price markers",
+    "Listing page with gallery, floor plan, features and validated contact form",
+    "Visitor favorites",
+    "Drag-and-drop lead pipeline",
+    "Lead detail: agent assignment, activity log, scheduled visits",
+    "Listing management: price, status, featured flag and view-to-inquiry conversion",
+    "Metrics: stage funnel, inquiries by source, response time and agent performance"
+  ],
+  "cover": "documentation/screenshots/realestate-demo/cover-1600x1000.png",
+  "screenshots_dir": "documentation/screenshots/realestate-demo/",
+  "demo_url_local": "http://localhost:3006",
+  "repo_path": "portfolio/realestate-demo"
+}
