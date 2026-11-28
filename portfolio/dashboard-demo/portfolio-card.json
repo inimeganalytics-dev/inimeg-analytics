@@ -1,0 +1,36 @@
+{
+  "name": "Mesa — Tablero de ventas",
+  "slug": "mesa-analytics-dashboard",
+  "demo": true,
+  "category_es": "Dashboards y analítica · Gastronomía",
+  "category_en": "Dashboards & analytics · Restaurants",
+  "description_es": "Tablero de ventas para una cadena gastronómica ficticia de 4 sucursales: indicadores con comparación contra el período anterior, sucursales, ingeniería de menú, mapa de calor por horario, objetivos mensuales y alertas automáticas con sugerencias. Proyecto demostrativo: empresa y datos ficticios.",
+  "description_en": "Sales dashboard for a fictional 4-location restaurant chain: KPIs compared with the previous period, branch comparison, menu engineering, hour-by-hour heatmap, monthly targets and automatic alerts with suggested actions. Demo project: fictional company and data.",
+  "tech": ["React 19", "TypeScript", "Vite", "Tailwind CSS 4", "Recharts", "Cloudflare Workers (static assets)"],
+  "features_es": [
+    "Ventas, tickets, ticket promedio y costo de mercadería con variación vs. período anterior",
+    "Filtros por período (7 días a 12 meses) y por sucursal",
+    "Comparativa de sucursales: ventas por silla, costo y tendencia",
+    "Objetivo mensual por sucursal con proyección a fin de mes",
+    "Ingeniería de menú: estrellas, caballos de batalla, enigmas y perros",
+    "Mapa de calor por día y hora con personal sugerido",
+    "Alertas automáticas explicables con acción sugerida",
+    "Exportación a CSV compatible con Excel",
+    "Diseño mobile first para que el dueño lo mire desde el celular"
+  ],
+  "features_en": [
+    "Revenue, tickets, average ticket and food cost vs. previous period",
+    "Filters by period (7 days to 12 months) and by branch",
+    "Branch comparison: revenue per seat, food cost and trend",
+    "Monthly target per branch with end-of-month projection",
+    "Menu engineering: stars, plowhorses, puzzles and dogs",
+    "Day-by-hour heatmap with suggested staffing",
+    "Explainable automatic alerts with a suggested action",
+    "Excel-friendly CSV export",
+    "Mobile-first design so the owner can check it on the phone"
+  ],
+  "cover": "documentation/screenshots/dashboard-demo/cover-1600x1000.png",
+  "screenshots_dir": "documentation/screenshots/dashboard-demo/",
+  "demo_url_local": "http://localhost:3003",
+  "repo_path": "portfolio/dashboard-demo"
+}

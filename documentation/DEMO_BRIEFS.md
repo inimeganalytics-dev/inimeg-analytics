@@ -65,3 +65,22 @@ bajo, gráfico de ventas por día) · CRUD de productos (con variantes y stock) 
 categorías · pedidos (ver detalle, cambiar estado: pendiente, pagado, preparando,
 enviado, entregado, cancelado) · clientes (listado y detalle con sus pedidos).
 Credenciales de demo documentadas en el README (generadas por el seed, no reales).
+
+## Ampliación a 10 proyectos (28/11/2026)
+
+Plan: https://claude.ai/artifact/TMyHFJa4kGXVZchBfg55i7. Los demos 3 a 10 son **SPAs estáticas**
+(Vite + React 19 + TypeScript + Tailwind CSS 4) con datos ficticios generados o guardados en el navegador,
+publicadas como *static assets* de Cloudflare Workers (sin consumo de CPU, a diferencia de Plano).
+Mismas reglas comunes: franja de demo, pie "Diseño y desarrollo", accesibilidad AA, mobile first,
+build + lint sin errores, README, `portfolio-card.json` y capturas.
+
+| Puerto | Carpeta | Demo | Servicio |
+|---|---|---|---|
+| 3003 | `portfolio/dashboard-demo` | Mesa — tablero de ventas gastronómico | Dashboards y analítica |
+| 3004 | (pendiente) | Alba — turnos de clínica odontológica | Turnos y reservas |
+| 3005 | (pendiente) | Norte Insumos — stock y facturación | Gestión / inventario |
+| 3006 | (pendiente) | Lumen Propiedades — portal + CRM | Web comercial + CRM |
+| 3007 | (pendiente) | Ríos & Asoc. — automatización | Automatización e integraciones |
+| 3008 | (pendiente) | Pulso — SaaS para gimnasios | SaaS |
+| 3009 | (pendiente) | Frío Sur — servicio técnico (PWA) | Software a medida |
+| 3010 | (pendiente) | Metalúrgica Ferro — del Excel al sistema | Modernización |
