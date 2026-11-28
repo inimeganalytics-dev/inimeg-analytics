@@ -296,7 +296,7 @@ export const en: Dictionary = {
           { src: "/work/plano-ecommerce/07-m.webp", alt: "Admin on mobile", kind: "mobile" as const },
         ],
         access: ["Admin: admin@plano.demo · PlanoAdmin2026!", "Customer: cliente@plano.demo · PlanoCliente2026!", "Approved card: 4242 4242 4242 4242 · declined: 4000 0000 0000 0002 (no real money is processed)"],
-        notice: "Demo under maintenance: we're tuning its hosting, so it may load slowly or show an error. If that happens, retry in a few seconds or get in touch.",
+        notice: "",
       },
       {
         slug: "mesa-analytics-dashboard",

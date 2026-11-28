@@ -299,7 +299,7 @@ export const es = {
           { src: "/work/plano-ecommerce/07-m.webp", alt: "Panel admin en móvil", kind: "mobile" as const },
         ],
         access: ["Admin: admin@plano.demo · PlanoAdmin2026!", "Cliente: cliente@plano.demo · PlanoCliente2026!", "Tarjeta aprobada: 4242 4242 4242 4242 · rechazada: 4000 0000 0000 0002 (no se procesa dinero real)"],
-        notice: "Demo en mantenimiento: estamos ajustando su hosting, así que puede tardar en cargar o mostrar un error. Si pasa, reintentá en unos segundos o escribinos.",
+        notice: "",
       },
       {
         slug: "mesa-analytics-dashboard",
