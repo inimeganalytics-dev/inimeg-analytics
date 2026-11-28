@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "halden-demo",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "halden-demo" }],
+  // Secretos opcionales: npx wrangler secret put RESEND_API_KEY
+  "vars": {
+    "NEXT_PUBLIC_STUDIO_URL": "https://web.inimeg.workers.dev",
+    "NEXT_PUBLIC_SITE_URL": "https://halden-demo.inimeg.workers.dev",
+    "CONTACT_TO_EMAIL": "inimeganalytics@gmail.com",
+    "CONTACT_DISABLE_FILE_FALLBACK": "true"
+  }
+}

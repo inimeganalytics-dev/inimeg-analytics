@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INIMEG ANALYTICS — Manual de marca</title>
+<link rel="icon" href="../favicon/icon.svg">
+<style>
+  @font-face { font-family: Geist; src: url(../fonts/Geist-SemiBold.ttf); font-weight: 600; }
+  @font-face { font-family: "Geist Mono"; src: url(../fonts/GeistMono-Medium.ttf); font-weight: 500; }
+  :root { --ink:#0B0C0E; --paper:#F4F3EF; --line:#DCDDE0; --mute:#5E626B; --signal:#FF5A1F; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font: 17px/1.6 Geist, system-ui, sans-serif; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 64px 0 48px; border-bottom: 1px solid var(--line); }
+  h1 { font-size: clamp(40px, 7vw, 88px); line-height: .95; letter-spacing: -.045em; margin: 32px 0 16px; font-weight: 600; }
+  h2 { font-size: 36px; letter-spacing: -.035em; margin: 0 0 8px; font-weight: 600; }
+  h3 { font-size: 18px; margin: 0 0 6px; letter-spacing: -.02em; }
+  .label { font: 500 12px/1.3 "Geist Mono", monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
+  section { padding: 72px 0; border-bottom: 1px solid var(--line); }
+  .grid { display: grid; gap: 16px; }
+  .g2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .g4 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+  .tile { border-radius: 12px; padding: 32px; min-height: 200px; display: flex; align-items: center; justify-content: center; }
+  .dark { background: var(--ink); color: var(--paper); }
+  .light { background: #fff; border: 1px solid var(--line); }
+  .sw { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background:#fff; }
+  .sw div { height: 120px; }
+  .sw p { margin: 0; padding: 12px 14px; font-size: 14px; }
+  .sw code { font: 500 12px "Geist Mono", monospace; color: var(--mute); display:block; }
+  .do, .dont { border-radius: 12px; padding: 24px; }
+  .do { background: #fff; border: 1px solid var(--line); }
+  .dont { background: #fff; border: 1px solid #f1c2b4; }
+  ul { padding-left: 20px; } li { margin: 4px 0; }
+  .lead { max-width: 720px; color: #27292E; font-size: 19px; }
+  .type-specimen p { margin: 0; }
+  .note { color: var(--mute); font-size: 14px; }
+  img { max-width: 100%; display: block; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="../logo/svg/logo-horizontal-light.svg" alt="INIMEG ANALYTICS" style="height:48px">
+    <h1>Manual de marca</h1>
+    <p class="lead">Guía básica para usar la identidad de INIMEG ANALYTICS de forma consistente en web, documentos, propuestas y redes. Versión 1.0 · Noviembre 2026.</p>
+  </div>
+</header>
+
+<section><div class="wrap">
+  <p class="label">01 · Concepto</p>
+  <h2>Signal Path</h2>
+  <p class="lead">El isotipo se construye con tres piezas geométricas sobre una retícula de 32×32: una barra vertical (la <em>I</em> de INIMEG y el cursor donde empieza todo desarrollo), una barra oblicua de avance (el movimiento hacia adelante: “move businesses forward”) y un punto de señal naranja (el resultado entregado). Se lee como <code>I/.</code>: una ruta que empieza, avanza y llega. Evita a propósito los clichés del sector (cerebros, robots, circuitos).</p>
+  <div class="grid g2" style="margin-top:32px">
+    <div class="tile light"><img src="../logo/svg/isotype-light.svg" alt="Isotipo" style="height:140px"></div>
+    <div class="tile dark"><img src="../logo/svg/isotype-dark.svg" alt="Isotipo sobre oscuro" style="height:140px"></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="label">02 · Logotipo</p>
+  <h2>Versiones</h2>
+  <p class="lead">Horizontal (uso principal), vertical (formatos cuadrados y piezas centradas), wordmark en una línea (navegación, firmas de email) e isotipo solo (favicon, avatar, marcas de agua). Cada versión existe para fondo claro y oscuro, y en monocromo negro y blanco.</p>
+  <div class="grid g2" style="margin-top:32px">
+    <div class="tile light"><img src="../logo/svg/logo-horizontal-light.svg" alt="" style="height:64px"></div>
+    <div class="tile dark"><img src="../logo/svg/logo-horizontal-dark.svg" alt="" style="height:64px"></div>
+    <div class="tile light"><img src="../logo/svg/logo-vertical-light.svg" alt="" style="height:140px"></div>
+    <div class="tile dark"><img src="../logo/svg/logo-vertical-dark.svg" alt="" style="height:140px"></div>
+    <div class="tile light"><img src="../logo/svg/wordmark-light.svg" alt="" style="height:22px"></div>
+    <div class="tile dark"><img src="../logo/svg/wordmark-dark.svg" alt="" style="height:22px"></div>
+  </div>
+  <div class="grid g2" style="margin-top:32px">
+    <div><h3>Área de resguardo</h3><p>Dejar alrededor del logo un espacio libre igual al ancho de la barra vertical del isotipo × 2.</p></div>
+    <div><h3>Tamaño mínimo</h3><p>Horizontal: 120 px de ancho en pantalla / 30 mm impreso. Isotipo: 16 px / 5 mm.</p></div>
+  </div>
+  <div class="grid g2" style="margin-top:24px">
+    <div class="do"><h3>Sí</h3><ul><li>Usar los archivos SVG originales de <code>/brand/logo/svg</code>.</li><li>Versión <em>light</em> sobre fondos claros y <em>dark</em> sobre fondos oscuros.</li><li>Monocromo cuando el medio no admite color.</li></ul></div>
+    <div class="dont"><h3>No</h3><ul><li>Deformar, rotar o cambiar proporciones.</li><li>Cambiar el color del punto de señal por otro que no sea naranja, negro o blanco.</li><li>Agregar sombras, degradados o contornos.</li><li>Recrear el logo con otra tipografía.</li></ul></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="label">03 · Color</p>
+  <h2>Paleta</h2>
+  <p class="lead">Base neutra de grafito y papel (cálido, editorial) con un único acento: <strong>Signal Orange</strong>. El naranja se usa con moderación: llamados a la acción, el punto del isotipo, datos destacados. Nunca para textos largos.</p>
+  <div class="grid g4" style="margin-top:32px">
+    <div class="sw"><div style="background:#0B0C0E"></div><p>Graphite 950<code>#0B0C0E</code></p></div>
+    <div class="sw"><div style="background:#1B1C20"></div><p>Graphite 800<code>#1B1C20</code></p></div>
+    <div class="sw"><div style="background:#5E626B"></div><p>Grey 600<code>#5E626B</code></p></div>
+    <div class="sw"><div style="background:#BEC0C5"></div><p>Grey 300<code>#BEC0C5</code></p></div>
+    <div class="sw"><div style="background:#DCDDE0"></div><p>Line<code>#DCDDE0</code></p></div>
+    <div class="sw"><div style="background:#F4F3EF"></div><p>Paper<code>#F4F3EF</code></p></div>
+    <div class="sw"><div style="background:#FF5A1F"></div><p>Signal Orange<code>#FF5A1F</code></p></div>
+    <div class="sw"><div style="background:#C93C0A"></div><p>Signal Deep<code>#C93C0A</code></p></div>
+  </div>
+  <p class="note" style="margin-top:16px">Accesibilidad: texto sobre Signal Orange siempre en Graphite 950 (contraste 6.7:1). Para texto naranja sobre fondo claro usar Signal Deep (AA en tamaños ≥ 18 px). Tokens completos en <code>/brand/tokens.json</code>.</p>
+</div></section>
+
+<section><div class="wrap">
+  <p class="label">04 · Tipografía</p>
+  <h2>Sistema tipográfico</h2>
+  <div class="grid g2 type-specimen" style="margin-top:32px">
+    <div class="do"><p class="label">Principal · Geist</p><p style="font-size:56px;letter-spacing:-.045em;line-height:1">Aa Bb 123</p><p>Títulos, interfaz y texto. Peso 600 para títulos con tracking negativo (−3 a −4,5 %); 400 para lectura.</p></div>
+    <div class="do"><p class="label">Técnica · Geist Mono</p><p style="font:500 40px 'Geist Mono',monospace;line-height:1.2">01 / API</p><p>Etiquetas, numeración, datos y detalles técnicos. Siempre en mayúsculas con tracking +12 %.</p></div>
+    <div class="do"><p class="label">Acento editorial · Instrument Serif Italic</p><p style="font:italic 56px Georgia,serif;line-height:1">avanzar</p><p>Solo para una palabra clave dentro de un titular. Nunca en párrafos.</p></div>
+    <div class="do"><p class="label">Licencias</p><p>Las tres familias son de uso libre (SIL Open Font License). Disponibles en Google Fonts y npm.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="label">05 · Iconografía y componentes</p>
+  <h2>Iconos y elementos gráficos</h2>
+  <p class="lead">Iconos lineales en retícula de 24 px, trazo 1,5, terminaciones rectas y ángulos de 45° (la misma lógica del isotipo). Implementados en <code>main-website/src/components/Icons.tsx</code>. Recursos gráficos: retícula de 12 columnas en líneas finas, numeración monoespaciada (01, 02…), cuadrado naranja como marcador y botones con forma de píldora.</p>
+  <div class="grid g4" style="margin-top:32px">
+    <div class="tile light" style="min-height:120px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0B0C0E" stroke-width="1.5" stroke-linecap="square"><rect x="3" y="4" width="18" height="16"/><path d="M3 8.5h18M7 13h6M7 16h10"/></svg></div>
+    <div class="tile light" style="min-height:120px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0B0C0E" stroke-width="1.5" stroke-linecap="square"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="11"/><rect x="3" y="14" width="7" height="7"/><path d="M14 18h7M14 21h4"/></svg></div>
+    <div class="tile light" style="min-height:120px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0B0C0E" stroke-width="1.5" stroke-linecap="square"><path d="M4 7h10l-3-3M20 17H10l3 3M18 4v6M6 14v6"/></svg></div>
+    <div class="tile light" style="min-height:120px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0B0C0E" stroke-width="1.5" stroke-linecap="square"><path d="M4 20V10M10 20V4M16 20v-7M14.5 6.5L20 4l-1 5.5"/></svg></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="label">06 · Aplicaciones</p>
+  <h2>Web y redes</h2>
+  <p class="lead">Piezas listas en <code>/brand/social</code>: avatar (1080×1080) claro y oscuro, portada de LinkedIn (1584×396) y tarjetas Open Graph en español e inglés (1200×630).</p>
+  <div class="grid g2" style="margin-top:32px">
+    <img src="../social/og-cover-es.png" alt="Tarjeta Open Graph" style="border-radius:12px">
+    <img src="../social/avatar-dark.png" alt="Avatar" style="border-radius:12px;max-width:315px">
+  </div>
+  <img src="../social/linkedin-banner.png" alt="Portada LinkedIn" style="border-radius:12px;margin-top:16px">
+  <h3 style="margin-top:40px">Voz y tono</h3>
+  <ul>
+    <li>Claro antes que técnico: explicamos el beneficio, después la tecnología.</li>
+    <li>Concreto: problemas reales, resultados verificables. Sin superlativos vacíos.</li>
+    <li>Honesto: nunca presentamos demos como clientes ni inventamos cifras.</li>
+    <li>Español rioplatense profesional (voseo) para Argentina; inglés neutro para el mercado internacional.</li>
+  </ul>
+</div></section>
+
+<footer style="padding:48px 0"><div class="wrap note">Archivos fuente generados por <code>brand/scripts/build-logos.mjs</code> (<code>npm run build</code> en /brand). © INIMEG ANALYTICS.</div></footer>
+</body>
+</html>

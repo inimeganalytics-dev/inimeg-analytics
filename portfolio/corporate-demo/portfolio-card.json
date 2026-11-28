@@ -1,0 +1,42 @@
+{
+  "name": "Halden — Arquitectura e Ingeniería",
+  "slug": "halden-corporate-demo",
+  "category_es": "Sitio web corporativo",
+  "category_en": "Corporate website",
+  "description_es": "Sitio corporativo para un estudio ficticio de arquitectura e ingeniería con sedes en Buenos Aires y Montevideo. Diseño editorial propio, renders arquitectónicos generados por código, portfolio filtrable de obras, páginas de detalle por servicio y por proyecto, y formulario comercial con validación y entrega configurable. Proyecto demostrativo: empresa y contenido ficticios.",
+  "description_en": "Corporate website for a fictional architecture and engineering firm based in Buenos Aires and Montevideo. Custom editorial design, code-generated architectural renders, filterable project portfolio, detail pages for every service and project, and a validated lead form with configurable delivery. Demo project: fictional company and content.",
+  "tech": ["Next.js 16 (App Router)", "React 19", "TypeScript", "Tailwind CSS 4", "Zod", "SVG generativo", "Resend (opcional)", "Playwright"],
+  "features_es": [
+    "Identidad de marca ficticia completa (logotipo, paleta, tipografía)",
+    "Home editorial con obra destacada y cifras",
+    "6 servicios con página de detalle: alcance, etapas, entregables y FAQ",
+    "Portfolio de 8 obras con filtro por tipología y ficha técnica",
+    "Renders, plantas y vistas generados por código (sin fotos de stock)",
+    "Equipo con avatares abstractos (sin fotos de personas)",
+    "Formulario comercial con validación cliente/servidor, honeypot y límite de envíos",
+    "Envío por email (Resend), webhook o modo local, con alternativa mailto",
+    "SEO técnico: metadata por página, Open Graph, sitemap, robots y JSON-LD",
+    "Responsive mobile first, accesibilidad AA y prefers-reduced-motion",
+    "Páginas estáticas prerenderizadas y cabeceras de seguridad"
+  ],
+  "features_en": [
+    "Complete fictional brand identity (logo, palette, typography)",
+    "Editorial home with featured project and key figures",
+    "6 services with detail pages: scope, phases, deliverables and FAQ",
+    "8-project portfolio with typology filter and fact sheet",
+    "Code-generated renders, floor plans and elevations (no stock photos)",
+    "Team page with abstract avatars (no photos of people)",
+    "Lead form with client/server validation, honeypot and rate limiting",
+    "Delivery via email (Resend), webhook or local mode, with mailto fallback",
+    "Technical SEO: per-page metadata, Open Graph, sitemap, robots and JSON-LD",
+    "Mobile-first responsive design, WCAG AA and prefers-reduced-motion",
+    "Statically prerendered pages and security headers"
+  ],
+  "cover": "documentation/screenshots/corporate-demo/cover-1600x1000.png",
+  "screenshots": {
+    "desktop": "documentation/screenshots/corporate-demo/home-desktop.png",
+    "mobile": "documentation/screenshots/corporate-demo/home-mobile.png"
+  },
+  "demo_url_local": "http://localhost:3001",
+  "fictional": true
+}

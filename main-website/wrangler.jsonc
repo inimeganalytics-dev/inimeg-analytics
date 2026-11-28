@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "web",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "web" }],
+  // Variables públicas (no secretas). Los secretos (RESEND_API_KEY) se cargan con:
+  //   npx wrangler secret put RESEND_API_KEY
+  "vars": {
+    "NEXT_PUBLIC_SITE_URL": "https://web.inimeg.workers.dev",
+    "NEXT_PUBLIC_DEMO_CORPORATE_URL": "https://halden-demo.inimeg.workers.dev",
+    "NEXT_PUBLIC_DEMO_ECOMMERCE_URL": "https://plano-demo.inimeg.workers.dev",
+    "NEXT_PUBLIC_CONTACT_EMAIL": "inimeganalytics@gmail.com",
+    "CONTACT_TO_EMAIL": "inimeganalytics@gmail.com",
+    "CONTACT_DISABLE_FILE_FALLBACK": "true"
+  }
+}

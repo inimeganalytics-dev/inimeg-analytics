@@ -1,0 +1,39 @@
+{
+  "name": "Plano — Desk Goods",
+  "slug": "plano-ecommerce",
+  "demo": true,
+  "category_es": "E-commerce · Tienda online + panel administrativo",
+  "category_en": "E-commerce · Online store + admin dashboard",
+  "description_es": "Tienda online completa para una marca ficticia de objetos de escritorio: catálogo con búsqueda y filtros, variantes con stock, carrito persistente, checkout con pagos de prueba y un panel administrativo con indicadores de ventas, inventario, pedidos y clientes. Proyecto demostrativo: marca y contenido ficticios.",
+  "description_en": "A complete online store for a fictional desk-goods brand: searchable, filterable catalog, variants with per-variant stock, persistent cart, checkout with test payments, and an admin dashboard with sales metrics, inventory, orders and customers. Demo project: fictional brand and content.",
+  "tech": ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "PostgreSQL", "Drizzle ORM", "PGlite", "Zod", "jose (JWT)", "bcrypt", "Cloudflare Workers (OpenNext)"],
+  "features_es": [
+    "Catálogo con búsqueda, categorías y filtros por precio, color y disponibilidad",
+    "Ficha de producto con galería y variantes con stock por variante",
+    "Carrito persistente con precios y stock validados en el servidor",
+    "Checkout validado y pagos de prueba (aprobado / rechazado), sin datos de tarjeta",
+    "Descuento de stock transaccional y devolución al cancelar",
+    "Cuentas de cliente con historial de pedidos",
+    "Panel admin: ventas, ticket promedio, stock bajo y gráfico diario",
+    "CRUD de productos, variantes, categorías; gestión de pedidos y clientes",
+    "Arquitectura de pagos lista para Mercado Pago y Stripe",
+    "SEO técnico, accesibilidad AA y diseño mobile first"
+  ],
+  "features_en": [
+    "Catalog with search, categories and price, color and availability filters",
+    "Product page with gallery and variants with per-variant stock",
+    "Persistent cart with server-validated prices and stock",
+    "Validated checkout with test payments (approved / declined), no card data",
+    "Transactional stock deduction, restored on cancellation",
+    "Customer accounts with order history",
+    "Admin dashboard: revenue, average order value, low stock and daily chart",
+    "CRUD for products, variants and categories; order and customer management",
+    "Payment architecture ready for Mercado Pago and Stripe",
+    "Technical SEO, WCAG AA accessibility and mobile-first design"
+  ],
+  "cover": "documentation/screenshots/ecommerce-demo/cover-1600x1000.png",
+  "screenshots_dir": "documentation/screenshots/ecommerce-demo/",
+  "demo_url_local": "http://localhost:3002",
+  "admin_demo_credentials": { "email": "admin@plano.demo", "password": "PlanoAdmin2026!" },
+  "repo_path": "portfolio/ecommerce-demo"
+}
