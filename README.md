@@ -10,6 +10,7 @@ Monorepo del lanzamiento de INIMEG ANALYTICS: identidad visual, web oficial y pr
 | `portfolio/ecommerce-demo/` | Demo 2: tienda "Plano — Desk Goods" + panel admin (marca ficticia) | 3002 |
 | `portfolio/dashboard-demo/` | Demo 3: tablero de ventas de "Mesa", cadena gastronómica ficticia (SPA estática) | 3003 |
 | `portfolio/booking-demo/` | Demo 4: turnos online y agenda de "Alba", clínica odontológica ficticia | 3004 |
+| `portfolio/erp-demo/` | Demo 5: gestión comercial de "Norte Insumos" (stock, ventas, facturación, cuentas corrientes) | 3005 |
 | `documentation/` | Arquitectura, despliegue, guía de contenidos, capturas | — |
 
 ## Arranque rápido

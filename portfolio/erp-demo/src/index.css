@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@theme {
+  --color-ink: #111827;
+  --color-navy: #14213D;
+  --color-navy-2: #22335A;
+  --color-amber: #FCA311;
+  --color-bg: #F2F3F5;
+  --color-card: #FFFFFF;
+  --color-line: #E1E4EA;
+  --color-muted: #5F6878;
+  --color-soft: #F7F8FA;
+  --color-good: #15803D;
+  --color-bad: #B91C1C;
+  --color-warn: #B45309;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+html { background: var(--color-bg); color: var(--color-ink); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid var(--color-amber); outline-offset: 2px; border-radius: 4px; }
+.tabular { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+@keyframes slide-in { from { transform: translateX(16px); opacity: 0 } to { transform: none; opacity: 1 } }
+.anim-in { animation: slide-in .2s ease-out; }
+@media print {
+  body * { visibility: hidden; }
+  #print-area, #print-area * { visibility: visible; }
+  #print-area { position: absolute; inset: 0; padding: 24px; }
+  .no-print { display: none !important; }
+}
