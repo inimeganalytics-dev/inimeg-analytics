@@ -77,7 +77,7 @@ build + lint sin errores, README, `portfolio-card.json` y capturas.
 | Puerto | Carpeta | Demo | Servicio |
 |---|---|---|---|
 | 3003 | `portfolio/dashboard-demo` | Mesa — tablero de ventas gastronómico | Dashboards y analítica |
-| 3004 | (pendiente) | Alba — turnos de clínica odontológica | Turnos y reservas |
+| 3004 | `portfolio/booking-demo` | Alba — turnos de clínica odontológica | Turnos y reservas |
 | 3005 | (pendiente) | Norte Insumos — stock y facturación | Gestión / inventario |
 | 3006 | (pendiente) | Lumen Propiedades — portal + CRM | Web comercial + CRM |
 | 3007 | (pendiente) | Ríos & Asoc. — automatización | Automatización e integraciones |

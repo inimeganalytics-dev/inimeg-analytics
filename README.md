@@ -9,6 +9,7 @@ Monorepo del lanzamiento de INIMEG ANALYTICS: identidad visual, web oficial y pr
 | `portfolio/corporate-demo/` | Demo 1: sitio corporativo de "Halden" (firma ficticia) | 3001 |
 | `portfolio/ecommerce-demo/` | Demo 2: tienda "Plano — Desk Goods" + panel admin (marca ficticia) | 3002 |
 | `portfolio/dashboard-demo/` | Demo 3: tablero de ventas de "Mesa", cadena gastronómica ficticia (SPA estática) | 3003 |
+| `portfolio/booking-demo/` | Demo 4: turnos online y agenda de "Alba", clínica odontológica ficticia | 3004 |
 | `documentation/` | Arquitectura, despliegue, guía de contenidos, capturas | — |
 
 ## Arranque rápido
