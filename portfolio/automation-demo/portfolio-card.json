@@ -1,0 +1,36 @@
+{
+  "name": "Ríos & Asoc. — Automatización de procesos contables",
+  "slug": "rios-accounting-automation",
+  "demo": true,
+  "category_es": "Automatización de procesos · Estudios contables",
+  "category_en": "Process automation · Accounting firms",
+  "description_es": "Plataforma de automatizaciones para un estudio contable ficticio: flujos visuales editables para avisar vencimientos, recibir y cargar comprobantes, conciliar el banco y dar de alta clientes, con registro detallado de cada ejecución. La conciliación bancaria, la validación de CUIT y el webhook funcionan de verdad en el navegador. Proyecto demostrativo: estudio, clientes y datos ficticios.",
+  "description_en": "Automation platform for a fictional accounting firm: editable visual flows for tax-deadline reminders, invoice intake, bank reconciliation and client onboarding, with a detailed log of every run. Bank reconciliation, tax ID validation and the webhook actually run in the browser. Demo project: fictional firm, clients and data.",
+  "tech": ["React 19", "TypeScript", "Vite", "Tailwind CSS 4", "Zod", "Webhooks", "Cloudflare Workers (static assets)"],
+  "features_es": [
+    "Editor visual de flujos: disparador, pasos, agregar, reordenar, activar y configurar",
+    "Plantillas de mensajes con variables y vista previa",
+    "Ejecución paso a paso en vivo y registro de cada corrida con tiempos y errores por caso",
+    "Aviso de vencimientos por email o WhatsApp según el canal preferido del cliente",
+    "Recepción de comprobantes: extracción, identificación, duplicados y planilla de IVA exportable",
+    "Conciliación bancaria real desde CSV: importe y fecha con tolerancia, gastos bancarios y diferencias",
+    "Alta de clientes con validación real de CUIT (dígito verificador)",
+    "Webhook real configurable para conectar con n8n, Make, Zapier o un CRM",
+    "Panel con ejecuciones, casos procesados y horas ahorradas estimadas"
+  ],
+  "features_en": [
+    "Visual flow editor: trigger, steps, add, reorder, toggle and configure",
+    "Message templates with variables and live preview",
+    "Live step-by-step execution and a log of every run with timings and per-case errors",
+    "Deadline reminders by email or WhatsApp based on each client's preferred channel",
+    "Invoice intake: extraction, client matching, duplicates and exportable VAT sheet",
+    "Real CSV bank reconciliation: amount and date with tolerance, bank fees and differences",
+    "Client onboarding with real tax ID (CUIT) check-digit validation",
+    "Real configurable webhook to connect with n8n, Make, Zapier or a CRM",
+    "Dashboard with runs, processed cases and estimated hours saved"
+  ],
+  "cover": "documentation/screenshots/automation-demo/cover-1600x1000.png",
+  "screenshots_dir": "documentation/screenshots/automation-demo/",
+  "demo_url_local": "http://localhost:3007",
+  "repo_path": "portfolio/automation-demo"
+}

@@ -80,8 +80,7 @@ build + lint sin errores, README, `portfolio-card.json` y capturas.
 | 3004 | `portfolio/booking-demo` | Alba — turnos de clínica odontológica | Turnos y reservas |
 | 3005 | `portfolio/erp-demo` | Norte Insumos — stock y facturación | Gestión / inventario |
 | 3006 | `portfolio/realestate-demo` | Lumen Propiedades — portal + CRM | Web + CRM / inmobiliarias |
-| 3006 | (pendiente) | Lumen Propiedades — portal + CRM | Web comercial + CRM |
-| 3007 | (pendiente) | Ríos & Asoc. — automatización | Automatización e integraciones |
+| 3007 | `portfolio/automation-demo` | Ríos & Asoc. — automatización contable | Automatización de procesos |
 | 3008 | (pendiente) | Pulso — SaaS para gimnasios | SaaS |
 | 3009 | (pendiente) | Frío Sur — servicio técnico (PWA) | Software a medida |
 | 3010 | (pendiente) | Metalúrgica Ferro — del Excel al sistema | Modernización |

@@ -1,0 +1,11 @@
+{
+  // Sitio 100% estático: Cloudflare sirve los archivos de ./dist sin ejecutar código
+  // (no consume CPU del plan gratuito de Workers).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rios-demo",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
