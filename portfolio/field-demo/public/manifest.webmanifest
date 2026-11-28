@@ -1,0 +1,14 @@
+{
+  "name": "Frío Sur · Órdenes de servicio (demo)",
+  "short_name": "Frío Sur",
+  "description": "App de órdenes de trabajo para técnicos de climatización. Proyecto demostrativo de INIMEG ANALYTICS.",
+  "start_url": "/#/tecnico",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F4F7FA",
+  "theme_color": "#0B2545",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
