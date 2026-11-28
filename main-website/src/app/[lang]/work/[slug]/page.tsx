@@ -26,7 +26,8 @@ export default async function WorkPage({ params }: PageProps<"/[lang]/work/[slug
   const t = getDictionary(lang);
   const p = t.work.items.find((x) => x.slug === slug);
   if (!p) notFound();
-  const other = t.work.items.find((x) => x.slug !== slug);
+  const idx = t.work.items.indexOf(p);
+  const other = t.work.items.length > 1 ? t.work.items[(idx + 1) % t.work.items.length] : undefined;
 
   return (
     <>
@@ -47,7 +48,7 @@ export default async function WorkPage({ params }: PageProps<"/[lang]/work/[slug
           </div>
           <aside className="lg:col-span-4 lg:self-end rounded-xl bg-ink p-6 text-paper" aria-labelledby="try-title">
             <h2 id="try-title" className="label text-mute-400">{t.work.tryTitle}</h2>
-            <p className="mt-3 text-sm text-mute-300">{t.work.tryText}</p>
+            <p className="mt-3 text-sm text-mute-300">{site.demos[p.demo] ? t.work.tryText : t.work.demoSoon}</p>
             {p.access.length > 0 && (
               <div className="mt-4 border-t border-ink-700 pt-4">
                 <p className="label text-mute-500">{t.work.accessTitle}</p>
@@ -63,10 +64,12 @@ export default async function WorkPage({ params }: PageProps<"/[lang]/work/[slug
                 {p.notice}
               </p>
             )}
-            <a href={site.demos[p.demo]} target="_blank" rel="noopener noreferrer" className="btn btn-signal mt-5 w-full">
-              {t.work.viewDemo}
-              <ArrowUpRight size={18} />
-            </a>
+            {site.demos[p.demo] ? (
+              <a href={site.demos[p.demo]} target="_blank" rel="noopener noreferrer" className="btn btn-signal mt-5 w-full">
+                {t.work.viewDemo}
+                <ArrowUpRight size={18} />
+              </a>
+            ) : null}
           </aside>
         </div>
         <div className="mt-12 overflow-hidden rounded-xl ring-1 ring-line group">
